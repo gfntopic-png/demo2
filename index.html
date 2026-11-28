@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>LUMIÈRE — студия красоты | Демо-сайт</title>
+  <meta name="description" content="Демо-сайт студии красоты LUMIÈRE: стрижки, окрашивание, косметология, маникюр и SPA. Все данные, отзывы и цены вымышлены.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0C0A10">
+  <meta property="og:title" content="LUMIÈRE — студия красоты (демо)">
+  <meta property="og:description" content="Демонстрационный сайт студии красоты. Все данные вымышлены.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%230C0A10"/><text x="32" y="44" font-family="Georgia,serif" font-size="34" font-style="italic" text-anchor="middle" fill="%23D8B56C">L</text></svg>'>
+  <link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <div class="ribbon" aria-hidden="true">DEMO</div>
+
+  <!-- ======================= ШАПКА ======================= -->
+  <header class="header" id="top">
+    <div class="container header__in">
+      <a class="logo" href="#top" aria-label="LUMIÈRE — на главную">
+        <span class="logo__mark" aria-hidden="true">L</span>
+        <span class="logo__text"><b>LUMI<em>È</em>RE</b><small>студия&nbsp;красоты</small></span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#works">Работы</a>
+        <a href="#prices">Цены</a>
+        <a href="#team">Мастера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__side">
+        <a class="header__phone" href="tel:+74950000000">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+          <span>+7 (495) 000-00-00</span>
+        </a>
+        <a class="btn btn--sm" href="#booking">Записаться</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <div class="mmenu" id="mobileMenu" aria-hidden="true">
+    <nav class="mmenu__nav" aria-label="Мобильная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#works">Работы</a>
+      <a href="#prices">Цены</a>
+      <a href="#team">Мастера</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="mmenu__foot">
+      <a class="btn" href="#booking">Записаться онлайн</a>
+      <a class="mmenu__phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+      <p>Ежедневно 10:00 — 21:00 · Москва, ул. Цветочная, 12</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ======================= ГЕРОЙ ======================= -->
+    <section class="hero" aria-label="О студии">
+      <div class="blob blob--1" aria-hidden="true"></div>
+      <div class="blob blob--2" aria-hidden="true"></div>
+
+      <div class="container hero__in">
+        <div class="hero__content">
+          <p class="hero__badge"><i aria-hidden="true"></i>Демо-версия сайта · все данные вымышлены</p>
+          <h1 class="hero__title">Красота <em>в каждой</em> детали</h1>
+          <p class="hero__text">
+            LUMIÈRE — студия красоты полного цикла: волосы, ногти, косметология и SPA.
+            Персональные программы ухода и мастера с опытом от шести лет.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#booking">Записаться онлайн</a>
+            <a class="btn btn--ghost" href="#works">Смотреть работы</a>
+          </div>
+          <ul class="hero__trust" aria-label="Ключевые факты">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"/></svg>4.9 — рейтинг на картах</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 1a3.5 3.5 0 1 0-3.5-3.5A3.5 3.5 0 0 0 8 12zm8 1c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4zm-8 1.2c-.6 0-1.4.1-2.2.3C4 15 2.5 16.1 2.5 17.5V19h5v-2c0-1.4.4-2.6 1.3-3.6A8.6 8.6 0 0 0 8 14.2z"/></svg>5 200+ довольных гостей</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 10.6 4.2 2.4-1 1.7L11 13.4V6.5h2z"/></svg>8 лет в Москве</li>
+          </ul>
+        </div>
+
+        <div class="hero__media" data-reveal>
+          <div class="hero__frame">
+            <img src="images/hero.jpg" width="1100" height="733" fetchpriority="high" decoding="async"
+                 alt="Мастер студии укладывает волосы клиентке">
+            <div class="float-card float-card--rating">
+              <b>★ 4.9</b>
+              <span>300+ отзывов<br>на картах</span>
+            </div>
+            <div class="float-card float-card--since">
+              <img src="images/hero-mini.jpg" width="700" height="467" loading="lazy" decoding="async"
+                   alt="Интерьер студии красоты">
+              <span><b>с 2018 года</b>в центре Москвы</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ul class="container stats" aria-label="Студия в цифрах">
+        <li><b data-count="8">0</b><span>лет мастерства</span></li>
+        <li><b data-count="12">0</b><span>мастеров в команде</span></li>
+        <li><b data-count="5200" data-suffix="+">0</b><span>довольных гостей</span></li>
+        <li><b data-count="4.9" data-decimals="1">0</b><span>средний рейтинг</span></li>
+      </ul>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Стрижки <i>✦</i> Окрашивание <i>✦</i> Косметология <i>✦</i> Маникюр <i>✦</i> Массаж <i>✦</i> Макияж <i>✦</i> SPA-ритуалы <i>✦</i> Брови и ресницы <i>✦</i>&nbsp;</span>
+        <span>Стрижки <i>✦</i> Окрашивание <i>✦</i> Косметология <i>✦</i> Маникюр <i>✦</i> Массаж <i>✦</i> Макияж <i>✦</i> SPA-ритуалы <i>✦</i> Брови и ресницы <i>✦</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ======================= УСЛУГИ ======================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Услуги</p>
+          <h2>Чем мы можем <em>быть полезны</em></h2>
+          <p class="section__sub">Шесть направлений, десятки процедур и один стандарт — внимание к деталям.</p>
+        </div>
+        <div class="services">
+          <article class="svc" data-reveal style="--d:.05s">
+            <div class="svc__img"><img src="images/svc-hair.jpg" loading="lazy" decoding="async" alt="Мастер моет голову клиентке перед стрижкой"></div>
+            <div class="svc__body">
+              <h3>Стрижки и укладки</h3>
+              <p>Авторские стрижки, брашинг, укладки на выход и уходовые ритуалы для волос любой длины.</p>
+              <div class="svc__foot"><span class="price">от 1 800 ₽</span><a class="link" href="#booking">Записаться<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="svc" data-reveal style="--d:.1s">
+            <div class="svc__img"><img src="images/svc-color.jpg" loading="lazy" decoding="async" alt="Результат сложного окрашивания волос"></div>
+            <div class="svc__body">
+              <h3>Окрашивание</h3>
+              <p>Сложные техники: airtouch, балаяж, шатуш. Бережные составы и уход после процедуры.</p>
+              <div class="svc__foot"><span class="price">от 3 500 ₽</span><a class="link" href="#booking">Записаться<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="svc" data-reveal style="--d:.15s">
+            <div class="svc__img"><img src="images/svc-nails.jpg" loading="lazy" decoding="async" alt="Нюдовый маникюр крупным планом"></div>
+            <div class="svc__body">
+              <h3>Маникюр и педикюр</h3>
+              <p>Аппаратный маникюр, гель-лак, укрепление и дизайн. Крафт-пакеты и стерилизация по нормам.</p>
+              <div class="svc__foot"><span class="price">от 1 500 ₽</span><a class="link" href="#booking">Записаться<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="svc" data-reveal style="--d:.05s">
+            <div class="svc__img"><img src="images/svc-cosm.jpg" loading="lazy" decoding="async" alt="Косметолог проводит уходовую процедуру для лица"></div>
+            <div class="svc__body">
+              <h3>Косметология</h3>
+              <p>Чистки, пилинги, уходовые и аппаратные программы под ваш тип кожи. Консультация — бесплатно.</p>
+              <div class="svc__foot"><span class="price">от 2 900 ₽</span><a class="link" href="#booking">Записаться<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="svc" data-reveal style="--d:.1s">
+            <div class="svc__img"><img src="images/svc-spa.jpg" loading="lazy" decoding="async" alt="Массажист выполняет массаж спины"></div>
+            <div class="svc__body">
+              <h3>Массаж и SPA</h3>
+              <p>Классический и лимфодренажный массаж, обёртывания и ароматные ритуалы для двоих.</p>
+              <div class="svc__foot"><span class="price">от 2 500 ₽</span><a class="link" href="#booking">Записаться<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="svc" data-reveal style="--d:.15s">
+            <div class="svc__img"><img src="images/svc-makeup.jpg" loading="lazy" decoding="async" alt="Мастер наносит макияж клиентке"></div>
+            <div class="svc__body">
+              <h3>Макияж и брови</h3>
+              <p>Дневной и вечерний макияж, архитектура и окрашивание бровей, ламинирование ресниц.</p>
+              <div class="svc__foot"><span class="price">от 1 200 ₽</span><a class="link" href="#booking">Записаться<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= РАБОТЫ ======================= -->
+    <section class="section section--alt" id="works">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Портфолио</p>
+          <h2>Работы <em>наших мастеров</em></h2>
+          <p class="section__sub">Нажмите на фото, чтобы рассмотреть детали.</p>
+        </div>
+
+        <div class="filters" data-reveal role="group" aria-label="Фильтр работ">
+          <button class="filter is-active" type="button" data-filter="all">Все</button>
+          <button class="filter" type="button" data-filter="hair">Волосы</button>
+          <button class="filter" type="button" data-filter="nails">Ногти</button>
+          <button class="filter" type="button" data-filter="cosm">Косметология</button>
+          <button class="filter" type="button" data-filter="spa">SPA</button>
+          <button class="filter" type="button" data-filter="makeup">Макияж</button>
+        </div>
+
+        <div class="works" id="worksGrid">
+          <figure class="work" data-cat="hair" data-reveal style="--d:.02s">
+            <img src="images/w1.jpg" loading="lazy" decoding="async" alt="Каре с окрашиванием в медный оттенок">
+            <figcaption><b>Каре с окрашиванием</b><span>Волосы</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="hair" data-reveal style="--d:.06s">
+            <img src="images/w2.jpg" loading="lazy" decoding="async" alt="Натуральный блонд после окрашивания">
+            <figcaption><b>Натуральный блонд</b><span>Волосы</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="nails" data-reveal style="--d:.1s">
+            <img src="images/w3.jpg" loading="lazy" decoding="async" alt="Красный маникюр с акцентным дизайном">
+            <figcaption><b>Красный маникюр</b><span>Ногти</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="nails" data-reveal style="--d:.14s">
+            <img src="images/w4.jpg" loading="lazy" decoding="async" alt="Нюдовый маникюр на вязаном фоне">
+            <figcaption><b>Нюдовый градиент</b><span>Ногти</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="cosm" data-reveal style="--d:.02s">
+            <img src="images/w5.jpg" loading="lazy" decoding="async" alt="Процедура глубокого очищения кожи">
+            <figcaption><b>Глубокое очищение</b><span>Косметология</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="spa" data-reveal style="--d:.06s">
+            <img src="images/w6.jpg" loading="lazy" decoding="async" alt="Аромамассаж с травяными саше">
+            <figcaption><b>Аромамассаж</b><span>SPA</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="makeup" data-reveal style="--d:.1s">
+            <img src="images/w7.jpg" loading="lazy" decoding="async" alt="Естественный дневной макияж">
+            <figcaption><b>Естественный макияж</b><span>Макияж</span></figcaption>
+          </figure>
+          <figure class="work" data-cat="cosm" data-reveal style="--d:.14s">
+            <img src="images/w8.jpg" loading="lazy" decoding="async" alt="Подобранные средства для домашнего ухода">
+            <figcaption><b>Подбор домашнего ухода</b><span>Косметология</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ЦЕНЫ ======================= -->
+    <section class="section" id="prices">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Прайс</p>
+          <h2>Честные цены, <em>без сюрпризов</em></h2>
+          <p class="section__sub">Стоимость фиксируем до процедуры. Первичная консультация — бесплатно.</p>
+        </div>
+
+        <div class="tabs" data-reveal>
+          <div class="tabs__nav" role="tablist" aria-label="Категории прайса">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="hair">Волосы</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="nails">Ногти</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="cosm">Косметология</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="spa">Массаж и SPA</button>
+          </div>
+
+          <div class="tab__panel is-active" data-panel="hair" role="tabpanel">
+            <ul class="pricelist">
+              <li><span>Женская стрижка</span><i></i><b>от 1 800 ₽</b></li>
+              <li><span>Стрижка + укладка</span><i></i><b>от 2 400 ₽</b></li>
+              <li><span>Окрашивание корней</span><i></i><b>от 3 500 ₽</b></li>
+              <li><span>Сложное окрашивание (airtouch, балаяж)</span><i></i><b>от 5 900 ₽</b></li>
+              <li><span>Вечерняя укладка</span><i></i><b>от 2 200 ₽</b></li>
+              <li><span>Уходовый ритуал для волос</span><i></i><b>от 1 900 ₽</b></li>
+            </ul>
+          </div>
+          <div class="tab__panel" data-panel="nails" role="tabpanel" hidden>
+            <ul class="pricelist">
+              <li><span>Маникюр классический</span><i></i><b>от 1 500 ₽</b></li>
+              <li><span>Маникюр с гель-лаком</span><i></i><b>от 2 300 ₽</b></li>
+              <li><span>Педикюр</span><i></i><b>от 2 700 ₽</b></li>
+              <li><span>Укрепление ногтей</span><i></i><b>от 800 ₽</b></li>
+              <li><span>Дизайн (за один ноготь)</span><i></i><b>от 100 ₽</b></li>
+              <li><span>Наращивание</span><i></i><b>от 3 900 ₽</b></li>
+            </ul>
+          </div>
+          <div class="tab__panel" data-panel="cosm" role="tabpanel" hidden>
+            <ul class="pricelist">
+              <li><span>Консультация косметолога</span><i></i><b>бесплатно</b></li>
+              <li><span>Комбинированная чистка</span><i></i><b>от 3 400 ₽</b></li>
+              <li><span>Пилинги</span><i></i><b>от 2 900 ₽</b></li>
+              <li><span>Уходовая программа для лица</span><i></i><b>от 3 200 ₽</b></li>
+              <li><span>Аппаратный уход</span><i></i><b>от 3 800 ₽</b></li>
+              <li><span>Архитектура бровей</span><i></i><b>от 1 200 ₽</b></li>
+            </ul>
+          </div>
+          <div class="tab__panel" data-panel="spa" role="tabpanel" hidden>
+            <ul class="pricelist">
+              <li><span>Классический массаж, 60 мин</span><i></i><b>от 2 500 ₽</b></li>
+              <li><span>Лимфодренажный массаж</span><i></i><b>от 3 000 ₽</b></li>
+              <li><span>Ароматное обёртывание</span><i></i><b>от 2 800 ₽</b></li>
+              <li><span>SPA-ритуал для двоих</span><i></i><b>от 6 500 ₽</b></li>
+              <li><span>Массаж головы и шеи, 30 мин</span><i></i><b>от 1 400 ₽</b></li>
+            </ul>
+          </div>
+        </div>
+        <p class="pricenote" data-reveal>* Все цены на этой странице вымышлены и приведены исключительно для примера.</p>
+      </div>
+    </section>
+
+    <!-- ======================= МАСТЕРА ======================= -->
+    <section class="section section--alt" id="team">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Команда</p>
+          <h2>Мастера, к которым <em>возвращаются</em></h2>
+          <p class="section__sub">У каждого мастера — от шести лет практики и личная запись на месяц вперёд.</p>
+        </div>
+        <div class="team">
+          <article class="tcard" data-reveal style="--d:.05s">
+            <div class="tcard__img"><img src="images/t1.jpg" loading="lazy" decoding="async" alt="Топ-стилист Софья Лорен"></div>
+            <h3>Софья Лорен</h3>
+            <p>Топ-стилист, основатель студии</p>
+            <span class="tcard__exp">стаж 9 лет</span>
+          </article>
+          <article class="tcard" data-reveal style="--d:.1s">
+            <div class="tcard__img"><img src="images/t2.jpg" loading="lazy" decoding="async" alt="Колорист Анна Грэд"></div>
+            <h3>Анна Грэд</h3>
+            <p>Колорист, специалист сложных техник</p>
+            <span class="tcard__exp">стаж 7 лет</span>
+          </article>
+          <article class="tcard" data-reveal style="--d:.15s">
+            <div class="tcard__img"><img src="images/t3.jpg" loading="lazy" decoding="async" alt="Косметолог Вера Ким"></div>
+            <h3>Вера Ким</h3>
+            <p>Косметолог, врач-дерматолог</p>
+            <span class="tcard__exp">стаж 8 лет</span>
+          </article>
+          <article class="tcard" data-reveal style="--d:.2s">
+            <div class="tcard__img"><img src="images/t4.jpg" loading="lazy" decoding="async" alt="Стилист Дмитрий Соловьёв"></div>
+            <h3>Дмитрий Соловьёв</h3>
+            <p>Стилист-универсал, мужские стрижки</p>
+            <span class="tcard__exp">стаж 6 лет</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ОТЗЫВЫ ======================= -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Отзывы</p>
+          <h2>Что говорят <em>наши гости</em></h2>
+          <p class="section__sub">Все отзывы вымышлены и написаны специально для этого демо-сайта.</p>
+        </div>
+
+        <div class="slider" data-reveal>
+          <div class="slider__track" id="revTrack">
+            <article class="rev">
+              <svg class="rev__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H6a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3H6v-3h4zm11 0h-4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3h-3v-3h4z"/></svg>
+              <div class="rev__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="rev__text">Впервые за долгое время мне подобрали цвет, который действительно подходит. Софья предложила airtouch вместо привычного окрашивания — результат держится уже третий месяц, отросшие корни выглядят аккуратно.</p>
+              <footer class="rev__foot">
+                <img src="images/r1.jpg" loading="lazy" decoding="async" alt="Фото Анны Смирновой">
+                <div><b>Анна Смирнова</b><span><i>Окрашивание</i> · 12 ноября 2026</span></div>
+              </footer>
+            </article>
+            <article class="rev">
+              <svg class="rev__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H6a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3H6v-3h4zm11 0h-4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3h-3v-3h4z"/></svg>
+              <div class="rev__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="rev__text">Хожу в LUMIÈRE за маникюром почти год. Ни разу не было сколов, покрытие держится четыре недели. Отдельная любовь — стерильность: всё вскрывают при мне из индивидуальных крафт-пакетов.</p>
+              <footer class="rev__foot">
+                <img src="images/r2.jpg" loading="lazy" decoding="async" alt="Фото Марии Козловой">
+                <div><b>Мария Козлова</b><span><i>Маникюр</i> · 2 ноября 2026</span></div>
+              </footer>
+            </article>
+            <article class="rev">
+              <svg class="rev__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H6a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3H6v-3h4zm11 0h-4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3h-3v-3h4z"/></svg>
+              <div class="rev__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="rev__text">Вера — врач, и это чувствуется: перед чисткой разобрали мой уход по баночкам, убрали лишнее и составили программу на два месяца. Кожа стала спокойнее, прошло утреннее шелушение.</p>
+              <footer class="rev__foot">
+                <img src="images/r3.jpg" loading="lazy" decoding="async" alt="Фото Елены Волковой">
+                <div><b>Елена Волкова</b><span><i>Косметология</i> · 26 октября 2026</span></div>
+              </footer>
+            </article>
+            <article class="rev">
+              <svg class="rev__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H6a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3H6v-3h4zm11 0h-4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3h-3v-3h4z"/></svg>
+              <div class="rev__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="rev__text">Пришла на массаж после смены работы — а вышла как будто из отпуска. Ароматные масла, тёплые полотенца и тишина. Теперь раз в месяц это мой обязательный ритуал заботы о себе.</p>
+              <footer class="rev__foot">
+                <img src="images/r4.jpg" loading="lazy" decoding="async" alt="Фото Ольги Петровой">
+                <div><b>Ольга Петрова</b><span><i>Массаж и SPA</i> · 18 октября 2026</span></div>
+              </footer>
+            </article>
+            <article class="rev">
+              <svg class="rev__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H6a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3H6v-3h4zm11 0h-4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3h-3v-3h4z"/></svg>
+              <div class="rev__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="rev__text">Дмитрий — единственный мастер, который не задал сто вопросов, а два правильных. Стрижка отрастает так, что через шесть недель форма всё ещё держится. Редкая точность.</p>
+              <footer class="rev__foot">
+                <img src="images/r5.jpg" loading="lazy" decoding="async" alt="Фото Ирины Соколовой">
+                <div><b>Ирина Соколова</b><span><i>Стрижка</i> · 5 октября 2026</span></div>
+              </footer>
+            </article>
+            <article class="rev">
+              <svg class="rev__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H6a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3H6v-3h4zm11 0h-4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h2a1 1 0 0 0 1-1v-3h-3v-3h4z"/></svg>
+              <div class="rev__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="rev__text">Делали макияж на выпускной сестры — продержался 14 часов и пережил все фото. Подобрали палитру под платье и цвет глаз, а потом показали, как повторить самой.</p>
+              <footer class="rev__foot">
+                <img src="images/r6.jpg" loading="lazy" decoding="async" alt="Фото Натальи Крымовой">
+                <div><b>Наталья Крымова</b><span><i>Макияж</i> · 20 сентября 2026</span></div>
+              </footer>
+            </article>
+          </div>
+
+          <div class="slider__nav">
+            <button class="sbtn" id="revPrev" type="button" aria-label="Предыдущий отзыв"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="slider__dots" id="revDots" role="tablist" aria-label="Слайды отзывов"></div>
+            <button class="sbtn" id="revNext" type="button" aria-label="Следующий отзыв"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ЗАПИСЬ ======================= -->
+    <section class="section section--alt" id="booking">
+      <div class="container booking">
+        <div class="booking__info" data-reveal>
+          <p class="eyebrow">Запись</p>
+          <h2>Оставьте заявку — <em>подберём мастера</em></h2>
+          <p class="section__sub">Перезвоним в течение 15 минут в рабочее время и предложим свободные окна. Форма в демо не отправляет данные.</p>
+
+          <ul class="booking__list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+              <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 10.6 4.2 2.4-1 1.7L11 13.4V6.5h2z"/></svg>
+              <span>Ежедневно 10:00 — 21:00</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.2 7.5 12.5 7.5 12.5s7.5-7.3 7.5-12.5A7.5 7.5 0 0 0 12 2zm0 10a2.5 2.5 0 1 1 2.5-2.5A2.5 2.5 0 0 1 12 12z"/></svg>
+              <span>Москва, ул. Цветочная, 12</span>
+            </li>
+          </ul>
+
+          <div class="socials">
+            <a href="#" class="soc" aria-label="Telegram (демо)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.4 2.9 11.6a.7.7 0 0 0 .05 1.3l4.6 1.5 1.8 5.5a.7.7 0 0 0 1.2.25l2.6-2.8 4.7 3.4a.7.7 0 0 0 1.1-.4l3.7-15a.7.7 0 0 0-.85-.85zM8.6 13.9l9.1-6.9-7.5 7.7-.3 3z"/></svg></a>
+            <a href="#" class="soc" aria-label="WhatsApp (демо)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a10.6 10.6 0 0 1-4.4-2.9 9.4 9.4 0 0 1-1.9-3.1c-.3-.9-.2-1.8.2-2.3.3-.4.7-.9 1.1-.9h.8c.2 0 .4.1.5.4l.9 2.1c.1.2 0 .4-.1.5l-.6.7c-.1.2-.2.3-.1.5a7.4 7.4 0 0 0 3.3 2.9c.3.1.5.1.7-.1l.8-.9c.2-.2.4-.2.6-.1l2 1c.3.1.4.3.4.5s0 .5-.1.6z"/></svg></a>
+            <a href="#" class="soc" aria-label="ВКонтакте (демо)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 18.3c-5.5 0-8.7-3.9-8.9-10.2h2.8c.1 4.6 2.2 6.6 3.8 7v-7h2.6v4c1.6-.2 3.3-2 3.9-4h2.6a8.6 8.6 0 0 1-3.9 5.2 9 9 0 0 1 4.5 5h-2.9a5.7 5.7 0 0 0-4.2-4.2v4.2z"/></svg></a>
+            <a href="#" class="soc" aria-label="Instagram (демо)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1a7 7 0 0 1 2.4.4 4.9 4.9 0 0 1 2.8 2.8 7 7 0 0 1 .4 2.4c.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9a7 7 0 0 1-.4 2.4 4.9 4.9 0 0 1-2.8 2.8 7 7 0 0 1-2.4.4c-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1a7 7 0 0 1-2.4-.4 4.9 4.9 0 0 1-2.8-2.8 7 7 0 0 1-.4-2.4C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9a7 7 0 0 1 .4-2.4 4.9 4.9 0 0 1 2.8-2.8 7 7 0 0 1 2.4-.4C9.2 2.2 9.6 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1a4.6 4.6 0 0 0-1.7.3 3.1 3.1 0 0 0-1.8 1.8 4.6 4.6 0 0 0-.3 1.7c-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7a4.6 4.6 0 0 0 .3 1.7 3.1 3.1 0 0 0 1.8 1.8 4.6 4.6 0 0 0 1.7.3c1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1a4.6 4.6 0 0 0 1.7-.3 3.1 3.1 0 0 0 1.8-1.8 4.6 4.6 0 0 0 .3-1.7c.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7a4.6 4.6 0 0 0-.3-1.7 3.1 3.1 0 0 0-1.8-1.8 4.6 4.6 0 0 0-1.7-.3c-1.2-.1-1.6-.1-4.7-.1zm0 3.1A4.9 4.9 0 1 1 7.1 12 4.9 4.9 0 0 1 12 7.1zm0 8a3.1 3.1 0 1 0-3.1-3.1 3.1 3.1 0 0 0 3.1 3.1zm6.2-8.2a1.1 1.1 0 1 1-1.1-1.1 1.1 1.1 0 0 1 1.1 1.1z"/></svg></a>
+          </div>
+        </div>
+
+        <form class="booking__form" id="bookingForm" novalidate data-reveal style="--d:.1s">
+          <h3>Форма записи <span class="chip chip--gold">демо</span></h3>
+          <div class="field">
+            <label for="fname">Ваше имя</label>
+            <input id="fname" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться?" required>
+            <small class="field__err">Пожалуйста, укажите имя</small>
+          </div>
+          <div class="field">
+            <label for="fphone">Телефон</label>
+            <input id="fphone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required>
+            <small class="field__err">Похоже, номер неполный</small>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="fserv">Услуга</label>
+              <select id="fserv" name="service">
+                <option>Стрижки и укладки</option>
+                <option>Окрашивание</option>
+                <option>Маникюр и педикюр</option>
+                <option>Косметология</option>
+                <option>Массаж и SPA</option>
+                <option>Макияж и брови</option>
+                <option selected>Консультация</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fdate">Желаемая дата</label>
+              <input id="fdate" name="date" type="date">
+            </div>
+          </div>
+          <div class="field">
+            <label for="fmsg">Комментарий <span class="muted">(необязательно)</span></label>
+            <textarea id="fmsg" name="message" rows="3" placeholder="Например: длинные волосы, хочу тёплый оттенок"></textarea>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="fagree" required>
+            <i aria-hidden="true"></i>
+            <span>Согласен(а) на обработку персональных данных</span>
+          </label>
+          <button class="btn btn--wide" type="submit" id="formBtn">Отправить заявку</button>
+          <p class="form__note">Это демонстрационная форма: данные никуда не отправляются и не сохраняются.</p>
+
+          <div class="form__done" id="formDone" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.3 14.4-4-4 1.4-1.4 2.6 2.6 5.4-5.4 1.4 1.4z"/></svg>
+            <b>Заявка принята!</b>
+            <p>Спасибо! Мы бы связались с вами в течение 15 минут.<br>Это демо — ничего не отправлено.</p>
+            <button class="btn btn--ghost btn--sm" type="button" id="formReset">Отправить ещё одну</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ======================= КОНТАКТЫ ======================= -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Контакты</p>
+          <h2>Как нас <em>найти</em></h2>
+          <p class="section__sub">Адрес вымышлен и существует только на этой карте.</p>
+        </div>
+
+        <div class="contacts">
+          <div class="contact-card" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.2 7.5 12.5 7.5 12.5s7.5-7.3 7.5-12.5A7.5 7.5 0 0 0 12 2zm0 10a2.5 2.5 0 1 1 2.5-2.5A2.5 2.5 0 0 1 12 12z"/></svg>
+            <div><b>Адрес</b><p>г. Москва, ул. Цветочная, 12</p><span>2 минуты от метро «Примерная»</span></div>
+          </div>
+          <div class="contact-card" data-reveal style="--d:.05s">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 10.6 4.2 2.4-1 1.7L11 13.4V6.5h2z"/></svg>
+            <div><b>Часы работы</b><p>Ежедневно 10:00 — 21:00</p><span>Без выходных и праздников</span></div>
+          </div>
+          <div class="contact-card" data-reveal style="--d:.1s">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+            <div><b>Телефон</b><p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p><span>Пишите в мессенджеры — отвечаем быстрее</span></div>
+          </div>
+          <div class="contact-card" data-reveal style="--d:.15s">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+            <div><b>Почта</b><p><a href="mailto:hello@lumiere-demo.ru">hello@lumiere-demo.ru</a></p><span>Для сотрудничества и вопросов</span></div>
+          </div>
+        </div>
+
+        <div class="map" data-reveal role="img" aria-label="Стилизованная карта с расположением студии">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="640" height="400" fill="#141019"/>
+            <g stroke="#221A2C" stroke-width="10" fill="none">
+              <path d="M-20 90 H660 M-20 180 H660 M-20 300 H660 M-20 380 H660"/>
+              <path d="M110 -20 V420 M250 -20 V420 M430 -20 V420 M560 -20 V420"/>
+            </g>
+            <g stroke="#2C2238" stroke-width="4" fill="none">
+              <path d="M-20 40 H660 M-20 135 H660 M-20 240 H660 M-20 340 H660"/>
+              <path d="M60 -20 V420 M180 -20 V420 M330 -20 V420 M500 -20 V420 M610 -20 V420"/>
+            </g>
+            <path d="M-20 330 C 120 300, 220 350, 340 320 S 560 260, 660 300" stroke="#3E4A66" stroke-width="26" fill="none" opacity=".55"/>
+            <path d="M-20 330 C 120 300, 220 350, 340 320 S 560 260, 660 300" stroke="#4A5A80" stroke-width="2" fill="none" opacity=".5"/>
+            <g fill="#1B1523" stroke="#241C2E" stroke-width="2">
+              <rect x="130" y="105" width="90" height="55" rx="6"/><rect x="270" y="200" width="70" height="60" rx="6"/>
+              <rect x="450" y="110" width="80" height="50" rx="6"/><rect x="480" y="230" width="60" height="90" rx="6"/>
+              <rect x="60" y="250" width="90" height="70" rx="6"/><rect x="350" y="60" width="60" height="90" rx="6"/>
+            </g>
+            <circle class="map__pulse" cx="330" cy="165" r="26" fill="none" stroke="#D8B56C" stroke-width="2" opacity=".6"/>
+            <circle class="map__pulse map__pulse--2" cx="330" cy="165" r="26" fill="none" stroke="#D8B56C" stroke-width="2" opacity=".6"/>
+            <circle cx="330" cy="172" r="5" fill="#D8B56C" opacity=".9"/>
+            <path d="M330 128c-8 0-14.5 6.5-14.5 14.5 0 11 14.5 24.5 14.5 24.5s14.5-13.5 14.5-24.5A14.5 14.5 0 0 0 330 128zm0 19a5 5 0 1 1 5-5 5 5 0 0 1-5 5z" fill="#D8B56C"/>
+            <g font-family="Manrope, sans-serif" font-size="13" fill="#8D8398">
+              <text x="255" y="185">ул. Цветочная</text>
+              <text x="20" y="70">Цветочный бульвар</text>
+              <text x="470" y="372">р. Тихая</text>
+            </g>
+          </svg>
+          <div class="map__label">
+            <b>LUMIÈRE</b>
+            <span>студия красоты</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= ПОДВАЛ ======================= -->
+  <footer class="footer">
+    <div class="container footer__in">
+      <div class="footer__brand">
+        <a class="logo" href="#top">
+          <span class="logo__mark" aria-hidden="true">L</span>
+          <span class="logo__text"><b>LUMI<em>È</em>RE</b><small>студия&nbsp;красоты</small></span>
+        </a>
+        <p>Демо-проект для портфолио: современный адаптивный сайт студии красоты с анимациями, фильтрами и формой записи.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <b>Разделы</b>
+        <a href="#services">Услуги</a>
+        <a href="#works">Работы</a>
+        <a href="#prices">Цены</a>
+        <a href="#team">Мастера</a>
+        <a href="#reviews">Отзывы</a>
+      </nav>
+      <div class="footer__contacts">
+        <b>Контакты</b>
+        <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+        <a href="mailto:hello@lumiere-demo.ru">hello@lumiere-demo.ru</a>
+        <span>Москва, ул. Цветочная, 12</span>
+        <span>Ежедневно 10:00 — 21:00</span>
+      </div>
+    </div>
+    <div class="container footer__bar">
+      <p>© <span id="year">2026</span> LUMIÈRE — демонстрационный сайт. Название, отзывы, цены, телефоны и адрес вымышлены.</p>
+      <a href="#top" class="to-top-link">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+
+  <!-- Лайтбокс для работ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр работы" hidden>
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <figure>
+      <img id="lbImg" src="" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
